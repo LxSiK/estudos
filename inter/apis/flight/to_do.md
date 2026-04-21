@@ -1,0 +1,4 @@
+- [x] sheety retorna iataCode, city, lowestPrice
+- [x] amadeus retorna iataCode, lowestPrice, datetime
+- [x] checa se cada iataCode teve lowestPrice
+- [ ] se sim, notifica e atualiza sheety
